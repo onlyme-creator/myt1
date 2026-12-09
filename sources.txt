@@ -1,0 +1,4 @@
+# Line 1 = playlist source, line 2 = EPG source. Blank lines and # comments are ignored.
+# When the upstream link changes, edit ONLY this file, then run the "Mirror Sources" workflow.
+https://spoo.me/D9KODI
+https://spoo.me/D9EPG
