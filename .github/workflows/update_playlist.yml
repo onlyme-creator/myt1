@@ -9,8 +9,8 @@
 #   dead_channels.txt  — unchanged by cloud runner (protected)
 #   health_report.txt  — updated with "cloud mode / pings skipped" note
 #
-# Files NEVER touched by this workflow:
-#   shrunk_epg.xml     — built only by local rebuild_epg.py on your home PC
+# Files rebuilt / never touched:
+#   shrunk_epg.xml     — rebuilt in the cloud by build_epg.py (no home PC needed)
 #   plex_us_epg.xml    — source file, never modified
 
 name: Update IPTV Playlist
@@ -21,7 +21,7 @@ on:
       - main
 
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 6,18 * * *"     # twice a day
 
   workflow_dispatch:
 
@@ -65,18 +65,22 @@ jobs:
       - name: Run playlist manager (cloud/skip-ping mode)
         run: python update_playlist.py --cloud
 
+      - name: Rebuild guide (shrunk_epg.xml)
+        run: python build_epg.py
+
       - name: Commit updated files
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add playlist.m3u dead_channels.txt health_report.txt
+          git add playlist.m3u dead_channels.txt health_report.txt shrunk_epg.xml epg_report.txt
 
           if git diff --cached --quiet; then
             echo "No changes to commit — repository is already up to date."
           else
             TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
-            git commit -m "chore: cloud health check [${TIMESTAMP}]"
+            git commit -m "chore: cloud health check + guide rebuild [${TIMESTAMP}]"
+            git pull --rebase
             git push
           fi
 
