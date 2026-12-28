@@ -478,18 +478,6 @@
     <display-name>Alfred Hitchcock Presents</display-name>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800014CG_20260421T142108SQUARE.png" />
   </channel>
-<programme start="20261227050000 +0000" stop="20261227052500 +0000" channel="plex.tv.Game.Show.Central.plex">
-    <title lang="en">Baggage</title>
-    <sub-title lang="en">Baggage 3024</sub-title>
-    <desc lang="en">"A Web of Guys" Jerry Springer hosts as daters decide how much emotional "baggage" they are willing to put up with when finding love. A dater must choose between men whose baggage includes deciding his girlfriend's dress code having pet black widows roaming the house.</desc>
-    <date>2011</date>
-    <category lang="en">Daytime TV + Games</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1002-3050/Baggage-default_v1.jpg" />
-    <episode-num system="onscreen">S3 E3024</episode-num>
-    <rating system="US">
-      <value>TV-14</value>
-    </rating>
-  </programme>
 <programme start="20261227052500 +0000" stop="20261227055100 +0000" channel="plex.tv.Game.Show.Central.plex">
     <title lang="en">Baggage</title>
     <sub-title lang="en">Baggage 3026</sub-title>

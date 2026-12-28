@@ -1,8 +1,8 @@
-Guide rebuild report — 2026-12-28 05:20 UTC
+Guide rebuild report — 2026-12-28 05:28 UTC
 
 Channels in playlist.m3u      : 122
 Channels with current guide   : 94
-Programmes written            : 9327
+Programmes written            : 9326
 
 SOURCES
   Mirror (upstream guide): OK
