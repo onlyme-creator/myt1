@@ -1,0 +1,45 @@
+Guide rebuild report — 2026-12-28 05:20 UTC
+
+Channels in playlist.m3u      : 122
+Channels with current guide   : 94
+Programmes written            : 9327
+
+SOURCES
+  Mirror (upstream guide): OK
+  epgshare01 US2: OK
+  epgshare01 US_LOCALS1: OK
+  doms9 TV: OK
+  Plex US: OK
+  Pluto US: OK
+  TCL: OK
+  Samsung TV Plus: OK
+
+CHANNEL IDS WITH NO CURRENT GUIDE DATA (28)
+  - 5c5c2b9d8002db3c3e0b1c6d
+  - 62e9145ec07f2a00070e68dc
+  - 62e9186f8b685d000773cf58
+  - 63da365f60bc8f0008a50f44
+  - 6512ec9f3a0d700008db4f0c
+  - 65e977a618036500082ec972
+  - 6675c713fc3a46000863dde7
+  - 677fafd91da79bfe4fb0b4ec
+  - 678aa104680721c77c506746
+  - 68e8fd7c3ede4398bc69af93
+  - 693bf37b75432d022c85ef01
+  - CBS (WTVR) Richmond, VA HD.us
+  - Freeform.us
+  - TomAndJerry.noepg
+  - plex.tv.AMC.Thrillers.plex
+  - plex.tv.Ancient.Aliens.plex
+  - plex.tv.BET.x.Tyler.Perry.Drama.plex
+  - plex.tv.GET.plex
+  - plex.tv.In.The.Heat.Of.The.Night.by.MGM.plex
+  - plex.tv.OuterSphere.by.Lionsgate.plex
+  - plex.tv.PBS.Nature.plex
+  - plex.tv.Pink.Panther.plex
+  - plex.tv.TV.One.Crime.&amp;.Justice.plex
+  - plex.tv.TVOne.Stars.&amp;.Stories.plex
+  - plex.tv.The.First.48.by.A&amp;E.plex
+  - plex.tv.The.Outer.Limits.plex
+  - plex.tv.The.Walking.Dead.Universe.plex
+  - plex.tv.Transformers.plex
