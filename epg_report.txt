@@ -1,45 +1,80 @@
-Guide rebuild report — 2026-12-29 01:27 UTC
+Guide rebuild report — 2026-12-29 03:56 UTC
 
-Channels in playlist.m3u      : 122
-Channels with current guide   : 94
-Programmes written            : 9580
+Channels in playlist.m3u      : 71
+Channels with current guide   : 42
+Programmes written            : 2920
+tvg-id values fixed in playlist: 0
+NOTE: a guide source failed, so name-based id remapping was skipped this run
 
 SOURCES
-  Mirror (upstream guide): OK
-  epgshare01 US2: OK
-  epgshare01 US_LOCALS1: OK
-  doms9 TV: OK
-  Plex US: OK
-  Pluto US: OK
-  TCL: OK
-  Samsung TV Plus: OK
+  epgshare01 US2: OK (793 channels)
+  epgshare01 US_LOCALS1: OK (4471 channels)
+  epgshare01 PLEX1: OK (703 channels)
+  open-epg US7: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.open-epg.com/files/un)
+  open-epg US9: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.open-epg.com/files/un)
+  open-epg US11: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.open-epg.com/files/un)
+  Pluto US: OK (466 channels)
+  Pluto all regions: OK (2717 channels)
+  Samsung TV Plus US: OK (815 channels)
+  Mirror (upstream): OK (190 channels)
+  Plex US: OK (703 channels)
+  TCL: OK (382 channels)
+  Samsung (BuddyChew): OK (2708 channels)
 
-CHANNEL IDS WITH NO CURRENT GUIDE DATA (28)
-  - 5c5c2b9d8002db3c3e0b1c6d
-  - 62e9145ec07f2a00070e68dc
-  - 62e9186f8b685d000773cf58
-  - 63da365f60bc8f0008a50f44
-  - 6512ec9f3a0d700008db4f0c
-  - 65e977a618036500082ec972
+IDS REMAPPED THIS RUN (0)
+  none
+
+NO CURRENT GUIDE DATA (29)
+  - 21pphhrjm5se2P
+  - 2dMNK0Wmk0MNzk
+  - 4pBuvVy3yK9sXf
+  - 5ceahFJq3BURXA
   - 6675c713fc3a46000863dde7
-  - 677fafd91da79bfe4fb0b4ec
-  - 678aa104680721c77c506746
-  - 68e8fd7c3ede4398bc69af93
-  - 693bf37b75432d022c85ef01
-  - CBS (WTVR) Richmond, VA HD.us
-  - Freeform.us
+  - 7TWluMmcZ1H2tr
+  - 8GpJkh6fPfAEfS
+  - 8leebag5ijrpWA
+  - AV6zfkWJ1ysSXd
+  - ApGiLjWqppPA0I
+  - CkxYbNj2t4dd82
+  - FnTLir8ZypsGat
+  - HXFIeDr47YrBwr
+  - LB08o4DHmcxf1e
+  - T57D0KorJhRNvS
   - TomAndJerry.noepg
-  - plex.tv.AMC.Thrillers.plex
-  - plex.tv.Ancient.Aliens.plex
-  - plex.tv.BET.x.Tyler.Perry.Drama.plex
-  - plex.tv.GET.plex
-  - plex.tv.In.The.Heat.Of.The.Night.by.MGM.plex
-  - plex.tv.OuterSphere.by.Lionsgate.plex
-  - plex.tv.PBS.Nature.plex
-  - plex.tv.Pink.Panther.plex
-  - plex.tv.TV.One.Crime.&amp;.Justice.plex
-  - plex.tv.TVOne.Stars.&amp;.Stories.plex
-  - plex.tv.The.First.48.by.A&amp;E.plex
-  - plex.tv.The.Outer.Limits.plex
-  - plex.tv.The.Walking.Dead.Universe.plex
-  - plex.tv.Transformers.plex
+  - X20ezVvgfOtILT
+  - a5mk71Du450II4
+  - agaenRkdGMNF49
+  - cLwvb2v3C2gKAM
+  - expKtqqfQs1Jm7
+  - iGKh0L30iSH9Nj
+  - iKamvnY73w2HJ6
+  - je6NwcL6jo1nTc
+  - kuJSnTFSgczCPw
+  - nnzxbmugKOCUl9
+  - qDWa0qG9v9d3yu
+  - xQhWTBpcn4XwWZ
+  - ygQ5blPDvAzvPn
+
+POSSIBLE MATCHES FOR THE ONES ABOVE (not applied — add to FORCED_MATCHES if right)
+  6675c713fc3a46000863dde7  ->  AM961182   (Ebony TV Drama)
+  ygQ5blPDvAzvPn  ->  TV.Land.HD.us2   (Afroland AfroKiddos)
+  ApGiLjWqppPA0I  ->  TV.Land.HD.us2   (AfroLand Black Experience)
+  a5mk71Du450II4  ->  Comedy.TV.HD.us2   (AfroLand Comedy)
+  5ceahFJq3BURXA  ->  TV.Land.HD.us2   (AfroLand Crime)
+  FnTLir8ZypsGat  ->  TV.Land.HD.us2   (Afroland Documentary)
+  T57D0KorJhRNvS  ->  TV.Land.HD.us2   (AfroLand Drama)
+  LB08o4DHmcxf1e  ->  TV.Land.HD.us2   (AfroLand Faith)
+  CkxYbNj2t4dd82  ->  TV.Land.HD.us2   (AfroLand Family)
+  qDWa0qG9v9d3yu  ->  TV.Land.HD.us2   (Afroland Featured)
+  8leebag5ijrpWA  ->  TV.Land.HD.us2   (AfroLand Nollywood)
+  nnzxbmugKOCUl9  ->  TV.Land.HD.us2   (AfroLand Romance)
+  je6NwcL6jo1nTc  ->  TV.Land.HD.us2   (AfroLand Thriller)
+  8GpJkh6fPfAEfS  ->  TV.Land.HD.us2   (Afroland Top 10)
+  kuJSnTFSgczCPw  ->  TV.Land.HD.us2   (AfroLandTV)
+  HXFIeDr47YrBwr  ->  Comedy.TV.HD.us2   (BET x Tyler Perry Comedy)
+  21pphhrjm5se2P  ->  plex.tv.BET.x.Tyler.Perry.Drama.plex   (BET x Tyler Perry Drama)
+  4pBuvVy3yK9sXf  ->  FE814954   (Elevation Church)
+  iGKh0L30iSH9Nj  ->  Lifetime.HD.us2   (Lifetime Movie Favorites)
+  2dMNK0Wmk0MNzk  ->  Lifetime.HD.us2   (Lifetime Movies Love & Drama)
+  7TWluMmcZ1H2tr  ->  654933ac986ad20008a1f406   (Little House on the Prairie)
+  cLwvb2v3C2gKAM  ->  MS.NOW.HD.us2   (MS NOW)

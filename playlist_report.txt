@@ -1,0 +1,14 @@
+Playlist build report — 2026-12-29 03:56 UTC
+
+Curated channels          : 45
+my_channels resolved      : 27 of 27
+Total in playlist.m3u     : 71
+
+SOURCES
+  famelack US: OK (1275 channels)
+
+IN my_channels BUT NOT FOUND (0)
+  none
+
+DUPLICATE NAMES SKIPPED (1)
+  - Pink Panther
