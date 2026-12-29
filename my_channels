@@ -1,0 +1,29 @@
+# Channels looked up in the famelack US playlist (by tvg-id, then by name).
+# Add more channels by pasting their #EXTINF line here — no stream link needed.
+#EXTINF:0001 tvg-id="ygQ5blPDvAzvPn" tvg-chno="52" group-title="famelack (us) [us] [False]" tvg-logo="", Afroland AfroKiddos
+#EXTINF:0001 tvg-id="ApGiLjWqppPA0I" tvg-chno="53" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Black Experience
+#EXTINF:0001 tvg-id="a5mk71Du450II4" tvg-chno="54" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Comedy
+#EXTINF:0001 tvg-id="5ceahFJq3BURXA" tvg-chno="55" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Crime
+#EXTINF:0001 tvg-id="FnTLir8ZypsGat" tvg-chno="56" group-title="famelack (us) [us] [False]" tvg-logo="", Afroland Documentary
+#EXTINF:0001 tvg-id="T57D0KorJhRNvS" tvg-chno="57" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Drama
+#EXTINF:0001 tvg-id="LB08o4DHmcxf1e" tvg-chno="58" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Faith
+#EXTINF:0001 tvg-id="CkxYbNj2t4dd82" tvg-chno="59" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Family
+#EXTINF:0001 tvg-id="qDWa0qG9v9d3yu" tvg-chno="60" group-title="famelack (us) [us] [False]" tvg-logo="", Afroland Featured
+#EXTINF:0001 tvg-id="8leebag5ijrpWA" tvg-chno="61" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Nollywood
+#EXTINF:0001 tvg-id="nnzxbmugKOCUl9" tvg-chno="62" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Romance
+#EXTINF:0001 tvg-id="je6NwcL6jo1nTc" tvg-chno="63" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Thriller
+#EXTINF:0001 tvg-id="8GpJkh6fPfAEfS" tvg-chno="64" group-title="famelack (us) [us] [False]" tvg-logo="", Afroland Top 10
+#EXTINF:0001 tvg-id="kuJSnTFSgczCPw" tvg-chno="65" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLandTV
+#EXTINF:0001 tvg-id="HXFIeDr47YrBwr" tvg-chno="160" group-title="famelack (us) [us] [False]" tvg-logo="", BET x Tyler Perry Comedy
+#EXTINF:0001 tvg-id="21pphhrjm5se2P" tvg-chno="161" group-title="famelack (us) [us] [False]" tvg-logo="", BET x Tyler Perry Drama
+#EXTINF:0001 tvg-id="xQhWTBpcn4XwWZ" tvg-chno="226" group-title="famelack (us) [us] [False]" tvg-logo="", CBS 6 Richmond VA (WTVR)
+#EXTINF:0001 tvg-id="4pBuvVy3yK9sXf" tvg-chno="375" group-title="famelack (us) [us] [False]" tvg-logo="", Elevation Church
+#EXTINF:0001 tvg-id="iGKh0L30iSH9Nj" tvg-chno="609" group-title="famelack (us) [us] [True]" tvg-logo="", Lifetime Movie Favorites
+#EXTINF:0001 tvg-id="2dMNK0Wmk0MNzk" tvg-chno="610" group-title="famelack (us) [us] [False]" tvg-logo="", Lifetime Movies Love & Drama
+#EXTINF:0001 tvg-id="7TWluMmcZ1H2tr" tvg-chno="613" group-title="famelack (us) [us] [False]" tvg-logo="", Little House on the Prairie
+#EXTINF:0001 tvg-id="cLwvb2v3C2gKAM" tvg-chno="681" group-title="famelack (us) [us] [False]" tvg-logo="", MS NOW
+#EXTINF:0001 tvg-id="agaenRkdGMNF49" tvg-chno="718" group-title="famelack (us) [us] [False]" tvg-logo="", NBC 13 Albany NY (WNYT)
+#EXTINF:0001 tvg-id="X20ezVvgfOtILT" tvg-chno="985" group-title="famelack (us) [us] [True]" tvg-logo="", TCM East
+#EXTINF:0001 tvg-id="iKamvnY73w2HJ6" tvg-chno="986" group-title="famelack (us) [us] [True]" tvg-logo="", TCM West
+#EXTINF:0001 tvg-id="expKtqqfQs1Jm7" tvg-chno="1049" group-title="famelack (us) [us] [True]" tvg-logo="", TNT East
+#EXTINF:0001 tvg-id="AV6zfkWJ1ysSXd" tvg-chno="1050" group-title="famelack (us) [us] [True]" tvg-logo="", TNT West
