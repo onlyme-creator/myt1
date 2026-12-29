@@ -1,4 +1,4 @@
-Playlist build report — 2026-12-29 20:07 UTC
+Playlist build report — 2026-12-29 23:31 UTC
 
 Curated channels          : 45
 my_channels resolved      : 27 of 27
