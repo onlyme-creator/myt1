@@ -1,7 +1,0 @@
-Health Report — 2026-12-29 01:27 UTC (Cloud Mode)
-============================================================
-  Network ping checks SKIPPED in cloud/CI mode.
-  All channels assumed ALIVE to prevent false-dead removals
-  caused by datacenter IP blocks from IPTV providers.
-  Run this script on your home PC for accurate ping results.
-============================================================
