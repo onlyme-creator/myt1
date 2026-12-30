@@ -1,8 +1,8 @@
-Playlist build report — 2026-12-30 20:30 UTC
+Playlist build report — 2026-12-30 20:49 UTC
 
-Curated channels          : 43
+Curated channels          : 42
 my_channels resolved      : 55 of 55
-Total in playlist.m3u     : 98
+Total in playlist.m3u     : 97
 
 SOURCES
   famelack US: OK (1275 channels)
