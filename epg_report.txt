@@ -1,58 +1,50 @@
-Guide rebuild report — 2026-12-30 14:17 UTC
+Guide rebuild report — 2026-12-30 20:29 UTC
 
-Channels in playlist.m3u      : 71
-Channels with current guide   : 42
-Programmes written            : 2906
-tvg-id values fixed in playlist: 0
-NOTE: a guide source failed, so name-based id remapping was skipped this run
+Channels in playlist.m3u      : 98
+Channels with current guide   : 81
+Programmes written            : 4381
+tvg-id values fixed in playlist: 9
+
 
 SOURCES
   epgshare01 US2: OK (793 channels)
   epgshare01 US_LOCALS1: OK (4471 channels)
   epgshare01 PLEX1: OK (703 channels)
-  open-epg US7: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.open-epg.com/files/un)
-  open-epg US9: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.open-epg.com/files/un)
-  open-epg US11: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.open-epg.com/files/un)
   Pluto US: OK (466 channels)
   Pluto all regions: OK (2717 channels)
   Samsung TV Plus US: OK (815 channels)
   Mirror (upstream): OK (190 channels)
   Plex US: OK (703 channels)
   TCL: OK (382 channels)
-  Samsung (BuddyChew): FAILED (HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com)
 
-IDS REMAPPED THIS RUN (0)
-  none
+IDS REMAPPED THIS RUN (9)
+  kuJSnTFSgczCPw -> 6a1610bebdf296985fd95603-60e737a4ebef9d002c4d0a0c  [forced]  AfroLandTV
+  4pBuvVy3yK9sXf -> FE814954  [forced]  Elevation Church
+  2dMNK0Wmk0MNzk -> US1600002OK  [forced]  Lifetime Movies Love & Drama
+  cLwvb2v3C2gKAM -> MS.NOW.HD.us2  [forced]  MS NOW
+  agaenRkdGMNF49 -> WNYT-DT.us_locals1  [forced]  NBC 13 Albany NY (WNYT)
+  X20ezVvgfOtILT -> Turner.Classic.Movies.HD.us2  [forced]  TCM East
+  expKtqqfQs1Jm7 -> TNT.HD.us2  [forced]  TNT East
+  AV6zfkWJ1ysSXd -> TNT.HD.(Pacific).us2  [forced]  TNT West
+  7TWluMmcZ1H2tr -> 654933ac986ad20008a1f406  [forced]  Little House on the Prairie
 
-NO CURRENT GUIDE DATA (29)
-  - 21pphhrjm5se2P
-  - 2dMNK0Wmk0MNzk
-  - 4pBuvVy3yK9sXf
+NO CURRENT GUIDE DATA (17)
   - 5ceahFJq3BURXA
   - 6675c713fc3a46000863dde7
-  - 7TWluMmcZ1H2tr
   - 8GpJkh6fPfAEfS
   - 8leebag5ijrpWA
-  - AV6zfkWJ1ysSXd
   - ApGiLjWqppPA0I
   - CkxYbNj2t4dd82
   - FnTLir8ZypsGat
-  - HXFIeDr47YrBwr
   - LB08o4DHmcxf1e
   - T57D0KorJhRNvS
   - TomAndJerry.noepg
-  - X20ezVvgfOtILT
   - a5mk71Du450II4
-  - agaenRkdGMNF49
-  - cLwvb2v3C2gKAM
-  - expKtqqfQs1Jm7
   - iGKh0L30iSH9Nj
   - iKamvnY73w2HJ6
   - je6NwcL6jo1nTc
-  - kuJSnTFSgczCPw
   - nnzxbmugKOCUl9
   - qDWa0qG9v9d3yu
-  - xQhWTBpcn4XwWZ
   - ygQ5blPDvAzvPn
 
 POSSIBLE MATCHES FOR THE ONES ABOVE (not applied — add to FORCED_MATCHES if right)
@@ -70,11 +62,4 @@ POSSIBLE MATCHES FOR THE ONES ABOVE (not applied — add to FORCED_MATCHES if ri
   nnzxbmugKOCUl9  ->  TV.Land.HD.us2   (AfroLand Romance)
   je6NwcL6jo1nTc  ->  TV.Land.HD.us2   (AfroLand Thriller)
   8GpJkh6fPfAEfS  ->  TV.Land.HD.us2   (Afroland Top 10)
-  kuJSnTFSgczCPw  ->  TV.Land.HD.us2   (AfroLandTV)
-  HXFIeDr47YrBwr  ->  Comedy.TV.HD.us2   (BET x Tyler Perry Comedy)
-  21pphhrjm5se2P  ->  plex.tv.BET.x.Tyler.Perry.Drama.plex   (BET x Tyler Perry Drama)
-  4pBuvVy3yK9sXf  ->  FE814954   (Elevation Church)
   iGKh0L30iSH9Nj  ->  Lifetime.HD.us2   (Lifetime Movie Favorites)
-  2dMNK0Wmk0MNzk  ->  Movies!.us2   (Lifetime Movies Love & Drama)
-  7TWluMmcZ1H2tr  ->  654933ac986ad20008a1f406   (Little House on the Prairie)
-  cLwvb2v3C2gKAM  ->  MS.NOW.HD.us2   (MS NOW)

@@ -1,14 +1,17 @@
-Playlist build report — 2026-12-30 14:17 UTC
+Playlist build report — 2026-12-30 20:29 UTC
 
-Curated channels          : 45
-my_channels resolved      : 27 of 27
-Total in playlist.m3u     : 71
+Curated channels          : 43
+my_channels resolved      : 55 of 55
+Total in playlist.m3u     : 98
 
 SOURCES
   famelack US: OK (1275 channels)
+  Samsung TV Plus US: OK (815 channels)
+  Pluto TV US: OK (466 channels)
+  Plex US: OK (703 channels)
 
 IN my_channels BUT NOT FOUND (0)
   none
 
-DUPLICATE NAMES SKIPPED (1)
-  - Pink Panther
+DUPLICATE NAMES SKIPPED (0)
+  none
