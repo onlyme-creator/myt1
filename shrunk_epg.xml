@@ -6516,20 +6516,6 @@
     <category lang="en">Football</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KVCRH.jpg?w=960&amp;h=540" />
     <previously-shown /></programme>
-<programme channel="ESPN2.HD.us2" start="20261229200000 +0000" stop="20261229203000 +0000">
-    <title lang="en">SportsCenter</title>
-    <sub-title lang="en">Year in Review</sub-title>
-    <desc lang="en">ESPN&apos;s flagship program provides sports news, highlights and analysis.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">News</category>
-    <category lang="en">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p186674_b_h8_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E71</episode-num>
-    <previously-shown />  <rating system="Australian Classification Board">
-      <value>G</value>
-    </rating>
-  </programme>
 <programme channel="ESPN2.HD.us2" start="20261229203000 +0000" stop="20261229210000 +0000">
     <title lang="en">Bad Beats</title>
     <desc lang="en">A look at the moments that drove sports bettors wild during recent games.</desc>
