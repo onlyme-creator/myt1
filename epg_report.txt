@@ -1,8 +1,8 @@
-Guide rebuild report — 2026-12-29 23:31 UTC
+Guide rebuild report — 2026-12-30 06:13 UTC
 
 Channels in playlist.m3u      : 71
 Channels with current guide   : 42
-Programmes written            : 2822
+Programmes written            : 2993
 tvg-id values fixed in playlist: 0
 NOTE: a guide source failed, so name-based id remapping was skipped this run
 
@@ -75,6 +75,6 @@ POSSIBLE MATCHES FOR THE ONES ABOVE (not applied — add to FORCED_MATCHES if ri
   21pphhrjm5se2P  ->  plex.tv.BET.x.Tyler.Perry.Drama.plex   (BET x Tyler Perry Drama)
   4pBuvVy3yK9sXf  ->  FE814954   (Elevation Church)
   iGKh0L30iSH9Nj  ->  Lifetime.HD.us2   (Lifetime Movie Favorites)
-  2dMNK0Wmk0MNzk  ->  Lifetime.HD.us2   (Lifetime Movies Love & Drama)
+  2dMNK0Wmk0MNzk  ->  Movies!.us2   (Lifetime Movies Love & Drama)
   7TWluMmcZ1H2tr  ->  654933ac986ad20008a1f406   (Little House on the Prairie)
   cLwvb2v3C2gKAM  ->  MS.NOW.HD.us2   (MS NOW)
