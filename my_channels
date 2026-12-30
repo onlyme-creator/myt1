@@ -14,16 +14,46 @@
 #EXTINF:0001 tvg-id="je6NwcL6jo1nTc" tvg-chno="63" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLand Thriller
 #EXTINF:0001 tvg-id="8GpJkh6fPfAEfS" tvg-chno="64" group-title="famelack (us) [us] [False]" tvg-logo="", Afroland Top 10
 #EXTINF:0001 tvg-id="kuJSnTFSgczCPw" tvg-chno="65" group-title="famelack (us) [us] [False]" tvg-logo="", AfroLandTV
-#EXTINF:0001 tvg-id="HXFIeDr47YrBwr" tvg-chno="160" group-title="famelack (us) [us] [False]" tvg-logo="", BET x Tyler Perry Comedy
-#EXTINF:0001 tvg-id="21pphhrjm5se2P" tvg-chno="161" group-title="famelack (us) [us] [False]" tvg-logo="", BET x Tyler Perry Drama
-#EXTINF:0001 tvg-id="xQhWTBpcn4XwWZ" tvg-chno="226" group-title="famelack (us) [us] [False]" tvg-logo="", CBS 6 Richmond VA (WTVR)
 #EXTINF:0001 tvg-id="4pBuvVy3yK9sXf" tvg-chno="375" group-title="famelack (us) [us] [False]" tvg-logo="", Elevation Church
 #EXTINF:0001 tvg-id="iGKh0L30iSH9Nj" tvg-chno="609" group-title="famelack (us) [us] [True]" tvg-logo="", Lifetime Movie Favorites
 #EXTINF:0001 tvg-id="2dMNK0Wmk0MNzk" tvg-chno="610" group-title="famelack (us) [us] [False]" tvg-logo="", Lifetime Movies Love & Drama
-#EXTINF:0001 tvg-id="7TWluMmcZ1H2tr" tvg-chno="613" group-title="famelack (us) [us] [False]" tvg-logo="", Little House on the Prairie
 #EXTINF:0001 tvg-id="cLwvb2v3C2gKAM" tvg-chno="681" group-title="famelack (us) [us] [False]" tvg-logo="", MS NOW
 #EXTINF:0001 tvg-id="agaenRkdGMNF49" tvg-chno="718" group-title="famelack (us) [us] [False]" tvg-logo="", NBC 13 Albany NY (WNYT)
 #EXTINF:0001 tvg-id="X20ezVvgfOtILT" tvg-chno="985" group-title="famelack (us) [us] [True]" tvg-logo="", TCM East
 #EXTINF:0001 tvg-id="iKamvnY73w2HJ6" tvg-chno="986" group-title="famelack (us) [us] [True]" tvg-logo="", TCM West
 #EXTINF:0001 tvg-id="expKtqqfQs1Jm7" tvg-chno="1049" group-title="famelack (us) [us] [True]" tvg-logo="", TNT East
 #EXTINF:0001 tvg-id="AV6zfkWJ1ysSXd" tvg-chno="1050" group-title="famelack (us) [us] [True]" tvg-logo="", TNT West
+#EXTINF:0001 tvg-id="7TWluMmcZ1H2tr" tvg-chno="613" group-title="famelack (us) [us] [False]" tvg-logo="", Little House on the Prairie
+
+# Refreshed every run from Samsung TV Plus, Pluto TV and Plex
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69271fa57faaeed71b910ac2", TVOne Stars and Stories
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6876f76054325376973fd314", Pink Panther
+#EXTINF:-1 tvg-id="US2500009PQ", BET x Tyler Perry Comedy
+#EXTINF:-1 tvg-id="US2500008CV", BET x Tyler Perry Drama
+#EXTINF:-1 tvg-id="US380000137", CBS 6 Richmond VA (WTVR)
+#EXTINF:-1 tvg-id="USBA34000049Z", Court TV
+#EXTINF:-1 tvg-id="USBD2500012DH", Ebony TV by Lionsgate
+#EXTINF:-1 tvg-id="USBD1200002PM", get TV
+#EXTINF:-1 tvg-id="US130000639", PBS Genealogy
+#EXTINF:-1 tvg-id="USBC3600013PC", PBS Kids
+#EXTINF:-1 tvg-id="US39000221B", Tales from the Crypt
+#EXTINF:-1 tvg-id="USBB3500002FL", TV Land Drama
+#EXTINF:-1 tvg-id="US46000120T", TV One Crime & Justice
+#EXTINF:-1 tvg-id="6a28827ef4a627f3b07df1ea", Cheers
+#EXTINF:-1 tvg-id="61f33318210549000806a530", Classic Movie Westerns
+#EXTINF:-1 tvg-id="561c5b0dada51f8004c4d855", Classic Movies Channel
+#EXTINF:-1 tvg-id="5f15e32b297f96000768f928", Classic TV Comedy
+#EXTINF:-1 tvg-id="5f15e3cccf49290007053c67", Classic TV Drama
+#EXTINF:-1 tvg-id="634f3011f4fff20007431641", I Love Lucy
+#EXTINF:-1 tvg-id="5f77977bd924d80007eee60c", Mission Impossible
+#EXTINF:-1 tvg-id="6ad7a57b1190f084ae117fe7", Nip/Tuck
+#EXTINF:-1 tvg-id="6197086891ddd4000739941a", Perry Mason
+#EXTINF:-1 tvg-id="65c69bbfd77d450008c7ffee", Star Trek: Deep Space Nine
+#EXTINF:-1 tvg-id="695c32671ca20bb8ca7fd8f7", Star Trek: Enterprise
+#EXTINF:-1 tvg-id="6675c88da1d7ad00084762cb", Star Trek: The Motion Pictures
+#EXTINF:-1 tvg-id="695c32e61ca20bb8ca802eb9", Star Trek: The Next Generation
+#EXTINF:-1 tvg-id="634dacf51d90320007fcd5fa", Star Trek: Voyager
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678819cadb8f0c5dc195cf50", Pam Grier's Soul Flix
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-686ece9798f4de63d27483b9", Stargate by MGM
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60d4edd6b2fdec002c141125", The Carol Burnett Show
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc770", Wu Tang Collection

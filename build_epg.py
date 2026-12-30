@@ -27,24 +27,29 @@ EPG_SOURCES = [
     ("epgshare01 US2",        "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"),
     ("epgshare01 US_LOCALS1", "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz"),
     ("epgshare01 PLEX1",      "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz"),
-    ("open-epg US7",          "https://www.open-epg.com/files/unitedstates7.xml"),
-    ("open-epg US9",          "https://www.open-epg.com/files/unitedstates9.xml"),
-    ("open-epg US11",         "https://www.open-epg.com/files/unitedstates11.xml"),
     ("Pluto US",              "https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz"),
     ("Pluto all regions",     "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/PlutoTV/all.xml"),
     ("Samsung TV Plus US",    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/SamsungTVPlus/us.xml"),
     ("Mirror (upstream)",     "https://raw.githubusercontent.com/onlyme-creator/mirror/main/epg.xml.gz"),
     ("Plex US",               "https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/us.xml.gz"),
     ("TCL",                   "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml"),
-    ("Samsung (BuddyChew)",   "https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/refs/heads/main/output/samsung_tvplus.xml"),
     # ← add more ("Name", "URL") guide sources here (.xml or .xml.gz)
 ]
 
 # Playlist tvg-id -> exact guide channel id (copied from your rebuild_epg.py)
 FORCED_MATCHES = {
+    "7TWluMmcZ1H2tr": "654933ac986ad20008a1f406",   # Little House on the Prairie
+    # Added: ids for channels that had no guide
+    "cLwvb2v3C2gKAM": "MS.NOW.HD.us2",
+    "expKtqqfQs1Jm7": "TNT.HD.us2",
+    "AV6zfkWJ1ysSXd": "TNT.HD.(Pacific).us2",
+    "X20ezVvgfOtILT": "Turner.Classic.Movies.HD.us2",
+    "4pBuvVy3yK9sXf": "FE814954",                        # Elevation Church
+    "2dMNK0Wmk0MNzk": "US1600002OK",                     # Lifetime Movies Love & Drama
+    "kuJSnTFSgczCPw": "6a1610bebdf296985fd95603-60e737a4ebef9d002c4d0a0c",  # AfroLandTV
     # famelack channels whose guide name is spelled differently
-    "xQhWTBpcn4XwWZ": "CBS (WTVR) Richmond, VA HD.us",   # CBS 6 Richmond
-    "agaenRkdGMNF49": "NBC (WNYT) Albany, NY HD.us",     # NBC 13 Albany
+    "xQhWTBpcn4XwWZ": "WTVR-DT.us_locals1",   # CBS 6 Richmond
+    "agaenRkdGMNF49": "WNYT-DT.us_locals1",   # NBC 13 Albany
     'EbonyTV.us': 'plex.tv.Ebony.TV.by.Lionsgate.plex',
  'WFLD-DT.us_locals1': 'WFLD-DT.us_locals1',
  'KTBC-DT.us_locals1': 'KTBC-DT.us_locals1',

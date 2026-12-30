@@ -22,6 +22,9 @@ import requests
 # ─────────────────────────────────────────────────────────────────────────────
 LOOKUP_SOURCES = [
     ("famelack US", "https://raw.githubusercontent.com/DEvmIb/famelack-channels-m3u/refs/heads/main/m3u/us.m3u"),
+    ("Samsung TV Plus US", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_us.m3u"),
+    ("Pluto TV US", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_us.m3u"),
+    ("Plex US", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_us.m3u"),
     # ← add more ("Name", "raw playlist URL") lookup sources here
 ]
 
@@ -35,7 +38,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                          "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 
 # Channels allowed to appear more than once (backup streams)
-ALLOW_DUPLICATE_NAMES = ["ESPN", "ESPN2", "ESPNU", "NFL Network"]
+ALLOW_DUPLICATE_NAMES = ["ESPN", "ESPN2", "ESPNU", "NFL Network", "Pink Panther"]
 
 
 def norm(s):
@@ -140,7 +143,7 @@ def main():
         if not src:
             missing.append(nm or tid)
             continue
-        name = disp(src["extinf"]) or nm
+        name = nm or disp(src["extinf"])
         resolved.append({"extinf": make_extinf(attr(src["extinf"], "tvg-id") or tid, name,
                                                attr(src["extinf"], "tvg-logo")),
                          "opts": src["opts"], "url": src["url"], "name": name})
