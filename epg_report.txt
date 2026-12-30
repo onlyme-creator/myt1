@@ -1,8 +1,8 @@
-Guide rebuild report — 2026-12-30 06:13 UTC
+Guide rebuild report — 2026-12-30 14:17 UTC
 
 Channels in playlist.m3u      : 71
 Channels with current guide   : 42
-Programmes written            : 2993
+Programmes written            : 2906
 tvg-id values fixed in playlist: 0
 NOTE: a guide source failed, so name-based id remapping was skipped this run
 
