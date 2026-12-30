@@ -329,6 +329,12 @@
     <icon src="https://metadata-static.plex.tv/9/gracenote/9d8afa2f4ad1e131fe022f1260171f3b.jpg" />
     <url>http://www.plex.tv</url>
   </channel>
+<channel id="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <display-name lang="en">OuterSphere by Lionsgate</display-name>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/22b7145b-08ae-4761-a94a-0baaea731e76/OuterSphere_2000X3000_Vertical_-_Chris_Connors.jpg" />
+    <icon src="https://provider-static.plex.tv/epg/cms/production/22b7145b-08ae-4761-a94a-0baaea731e76/OuterSphere_2000X3000_Vertical_-_Chris_Connors.jpg" />
+    <url>http://www.plex.tv</url>
+  </channel>
 <channel id="plex.tv.PBS.Nature.plex">
     <display-name lang="en">PBS Nature</display-name>
     <icon src="https://metadata-static.plex.tv/8/gracenote/81e68050d971b48b69d2c5895c14530f.jpg" />
@@ -40933,6 +40939,502 @@
     <premiere lang="en" />
     <rating system="US">
       <value>TV-Y7</value>
+    </rating>
+  </programme>
+<programme start="20261230015000 +0000" stop="20261230035500 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Push</title>
+    <desc lang="en">Two kids with special abilities must find a girl in Hong Kong before a shadowy government organization does.</desc>
+    <date>2009</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550023_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230035500 +0000" stop="20261230054100 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Dredd</title>
+    <desc lang="en">In a violent, futuristic city, a cop teams with a trainee to take down a gang dealing a reality-altering drug.</desc>
+    <date>2012</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382349_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261230054100 +0000" stop="20261230075800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Gods of Egypt</title>
+    <desc lang="en">A mortal teams with the god Horus in an alliance against Set, the god of darkness, who usurped Egypt's throne.</desc>
+    <date>2016</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550058_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230075800 +0000" stop="20261230100700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Kick-Ass</title>
+    <desc lang="en">Dave Lizewski makes the simple decision to become a super-hero even though he has no powers or training.</desc>
+    <date>2010</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382214_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261230100700 +0000" stop="20261230122200 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Power Rangers</title>
+    <desc lang="en">Five teenagers, infused with superhuman abilities, must harness their newfound powers to battle alien invaders.</desc>
+    <date>2017</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2620040_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230122200 +0000" stop="20261230140900 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Dredd</title>
+    <desc lang="en">In a violent, futuristic city, a cop teams with a trainee to take down a gang dealing a reality-altering drug.</desc>
+    <date>2012</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382349_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261230140900 +0000" stop="20261230164700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Divergent</title>
+    <desc lang="en">In a world divided by factions based on virtues, Tris learns she's Divergent and won't fit in.</desc>
+    <date>2014</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550141_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230164700 +0000" stop="20261230185700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Divergent Series: Insurgent</title>
+    <desc lang="en">Tris must confront her inner demons and fight against an alliance which threatens to tear her society apart.</desc>
+    <date>2015</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550363_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230185700 +0000" stop="20261230210800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Divergent Series: Allegiant</title>
+    <desc lang="en">ALLEGIANT takes Tris and Four into a new world, far more dangerous than ever before.</desc>
+    <date>2016</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550379_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230210800 +0000" stop="20261230234600 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Divergent</title>
+    <desc lang="en">In a world divided by factions based on virtues, Tris learns she's Divergent and won't fit in.</desc>
+    <date>2014</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550141_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261230234600 +0000" stop="20261231015600 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Divergent Series: Insurgent</title>
+    <desc lang="en">Tris must confront her inner demons and fight against an alliance which threatens to tear her society apart.</desc>
+    <date>2015</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550363_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231015600 +0000" stop="20261231040700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Divergent Series: Allegiant</title>
+    <desc lang="en">ALLEGIANT takes Tris and Four into a new world, far more dangerous than ever before.</desc>
+    <date>2016</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550379_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231040700 +0000" stop="20261231062900 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Moonfall</title>
+    <desc lang="en">A mysterious force knocks the moon from its orbit and sends it hurtling on a collision course toward earth.</desc>
+    <date>2022</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550478_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231062900 +0000" stop="20261231090200 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Valerian and the City of a Thousand Planets</title>
+    <desc lang="en">A dark force threatens Alpha, a vast metropolis and home to species from a thousand planets.</desc>
+    <date>2017</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/1160786_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231090200 +0000" stop="20261231110800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Ender's Game</title>
+    <desc lang="en">After an alien invasion, an unlikely recruit commands Earth's forces and fights for the future of humanity.</desc>
+    <date>2013</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550038_thumbnail.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231110800 +0000" stop="20261231132700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Knowing</title>
+    <desc lang="en">A professor comes across a series of numbers and realizes they predicted every disaster over the last 50 years.</desc>
+    <date>2009</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550014_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231132700 +0000" stop="20261231154800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Moonfall</title>
+    <desc lang="en">A mysterious force knocks the moon from its orbit and sends it hurtling on a collision course toward earth.</desc>
+    <date>2022</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/2550478_landscape.jpg" />
+    <rating system="US">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261231154800 +0000" stop="20261231173600 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun</title>
+    <desc lang="en">An evil, sadistic Leprechaun goes on a killing rampage in search of his beloved pot of gold.</desc>
+    <date>1993</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380162_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261231173600 +0000" stop="20261231191600 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun 2</title>
+    <desc lang="en">The leprechaun selects the descendant of his slave to be his bride, leaving the girl's boyfriend to save her.</desc>
+    <date>1994</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380163_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261231191600 +0000" stop="20261231210500 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun 3</title>
+    <desc lang="en">The Leprechaun is trying his luck in Las Vegas after a college student stumbles upon stolen gold shillings.</desc>
+    <date>1995</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380164_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261231210500 +0000" stop="20261231225700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun 4: In Space</title>
+    <desc lang="en">The evil leprechaun returns with a new plot to become king of an alien planet.</desc>
+    <date>1997</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380165_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20261231225700 +0000" stop="20270101004400 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun V: In the Hood</title>
+    <desc lang="en">A group of rappers steal a magical flute that instantly makes them successful but also awakens the leprechaun.</desc>
+    <date>2000</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380166_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101004400 +0000" stop="20270101023000 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun: Back 2 Tha Hood</title>
+    <desc lang="en">When a group of friends finds a chest full of gold coins, they end up encountering a very nasty Leprechaun.</desc>
+    <date>2003</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380167_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101023000 +0000" stop="20270101041800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun</title>
+    <desc lang="en">An evil, sadistic Leprechaun goes on a killing rampage in search of his beloved pot of gold.</desc>
+    <date>1993</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380162_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101041800 +0000" stop="20270101055800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun 2</title>
+    <desc lang="en">The leprechaun selects the descendant of his slave to be his bride, leaving the girl's boyfriend to save her.</desc>
+    <date>1994</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380163_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101055800 +0000" stop="20270101074700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun 3</title>
+    <desc lang="en">The Leprechaun is trying his luck in Las Vegas after a college student stumbles upon stolen gold shillings.</desc>
+    <date>1995</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380164_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101074700 +0000" stop="20270101093900 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun 4: In Space</title>
+    <desc lang="en">The evil leprechaun returns with a new plot to become king of an alien planet.</desc>
+    <date>1997</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380165_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101093900 +0000" stop="20270101112600 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun V: In the Hood</title>
+    <desc lang="en">A group of rappers steal a magical flute that instantly makes them successful but also awakens the leprechaun.</desc>
+    <date>2000</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380166_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101112600 +0000" stop="20270101131200 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Leprechaun: Back 2 Tha Hood</title>
+    <desc lang="en">When a group of friends finds a chest full of gold coins, they end up encountering a very nasty Leprechaun.</desc>
+    <date>2003</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380167_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101131200 +0000" stop="20270101144700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Knights of Badassdom</title>
+    <desc lang="en">Live-action role players conjure up a demon from Hell by mistake and they must deal with the consequences.</desc>
+    <date>2014</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/5552020_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101144700 +0000" stop="20270101164200 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Rise of the Fellowship</title>
+    <desc lang="en">A group of geeks become a true fellowship and learns that there's a little bit of geek-and hero-in all of us.</desc>
+    <date>2013</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/5553031_landscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101164200 +0000" stop="20270101180900 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Lesbian Vampire Killers</title>
+    <desc lang="en">Two hapless friends encounter a nest of beautiful Sapphic bloodsuckers that are enslaved by an ancient curse.</desc>
+    <date>2009</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/3770070_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101180900 +0000" stop="20270101194900 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Cooties</title>
+    <desc lang="en">A mysterious virus hits an elementary school, transforming the kids into a feral swarm of mass savages.</desc>
+    <date>2015</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382654_landscape.jpg" />
+    <rating system="US">
+      <value>R</value>
+    </rating>
+  </programme>
+<programme start="20270101194900 +0000" stop="20270101213900 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Fido</title>
+    <desc lang="en">Timmy's best friend is his zombie named Fido. But when Fido eats the neighbor, mom and dad hit the roof.</desc>
+    <date>2007</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9381776_landscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101213900 +0000" stop="20270101232000 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Hellbenders</title>
+    <desc lang="en">A team of ministers who live in a constant state of debauchery, work to drag the worst of demons back to Hell.</desc>
+    <date>2013</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382617_landscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270101232000 +0000" stop="20270102005500 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Knights of Badassdom</title>
+    <desc lang="en">Live-action role players conjure up a demon from Hell by mistake and they must deal with the consequences.</desc>
+    <date>2014</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/5552020_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102005500 +0000" stop="20270102025000 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Rise of the Fellowship</title>
+    <desc lang="en">A group of geeks become a true fellowship and learns that there's a little bit of geek-and hero-in all of us.</desc>
+    <date>2013</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/5553031_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102025000 +0000" stop="20270102041600 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Lesbian Vampire Killers</title>
+    <desc lang="en">Two hapless friends encounter a nest of beautiful Sapphic bloodsuckers that are enslaved by an ancient curse.</desc>
+    <date>2009</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/3770070_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102041600 +0000" stop="20270102055700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Cooties</title>
+    <desc lang="en">A mysterious virus hits an elementary school, transforming the kids into a feral swarm of mass savages.</desc>
+    <date>2015</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382654_landscape.jpg" />
+    <rating system="US">
+      <value>R</value>
+    </rating>
+  </programme>
+<programme start="20270102055700 +0000" stop="20270102074700 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Fido</title>
+    <desc lang="en">Timmy's best friend is his zombie named Fido. But when Fido eats the neighbor, mom and dad hit the roof.</desc>
+    <date>2007</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9381776_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102074700 +0000" stop="20270102092800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Hellbenders</title>
+    <desc lang="en">A team of ministers who live in a constant state of debauchery, work to drag the worst of demons back to Hell.</desc>
+    <date>2013</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382617_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102092800 +0000" stop="20270102110300 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Knights of Badassdom</title>
+    <desc lang="en">Live-action role players conjure up a demon from Hell by mistake and they must deal with the consequences.</desc>
+    <date>2014</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/5552020_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102110300 +0000" stop="20270102125800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Rise of the Fellowship</title>
+    <desc lang="en">A group of geeks become a true fellowship and learns that there's a little bit of geek-and hero-in all of us.</desc>
+    <date>2013</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/5553031_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102125800 +0000" stop="20270102142400 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Lesbian Vampire Killers</title>
+    <desc lang="en">Two hapless friends encounter a nest of beautiful Sapphic bloodsuckers that are enslaved by an ancient curse.</desc>
+    <date>2009</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/3770070_landscape.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102142400 +0000" stop="20270102162800 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Voices</title>
+    <desc lang="en">Ryan Reynolds plays a lovable, inadvertent serial killer looking for romance in this off-beat comedy thriller.</desc>
+    <date>2015</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382651_thumbnail.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102162800 +0000" stop="20270102182200 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Inhabitant</title>
+    <desc lang="en">A descendant of Lizzie Borden grapples with her dark family past amid a series of real-life small-town murders.</desc>
+    <date>2022</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382952_landscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102182200 +0000" stop="20270102201200 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">May</title>
+    <desc lang="en">An awkward veterinary assistant descends into depravity after developing a crush on a boy with perfect hands.</desc>
+    <date>2003</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9380180_landscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102201200 +0000" stop="20270102220100 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">Vivarium</title>
+    <desc lang="en">A couple looking for a home find themselves trapped in a labyrinth-like neighborhood of identical houses.</desc>
+    <date>2020</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/3150068_landscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-14</value>
+    </rating>
+  </programme>
+<programme start="20270102234900 +0000" stop="20270103015300 +0000" channel="plex.tv.OuterSphere.by.Lionsgate.plex">
+    <title lang="en">The Voices</title>
+    <desc lang="en">Ryan Reynolds plays a lovable, inadvertent serial killer looking for romance in this off-beat comedy thriller.</desc>
+    <date>2015</date>
+    <category lang="en">Adrenaline + Sci-Fi</category>
+    <icon src="https://amagicloud-lionsgate.s3.amazonaws.com/Images/S3/9382651_thumbnail.jpg" />
+    <rating system="US">
+      <value>TV-14</value>
     </rating>
   </programme>
 <programme channel="561c5b0dada51f8004c4d855" start="20261230173000 +0000" stop="20261230194500 +0000">

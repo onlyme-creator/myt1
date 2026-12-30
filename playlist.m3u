@@ -193,3 +193,5 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-686ece9798f4
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60d4edd6b2fdec002c141125/?X-Plex-Token=yaKz8CGaR4MYGtZKWz6q
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc770" tvg-name="Wu Tang Collection" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wu-tang-collection.png" group-title="TV",Wu Tang Collection
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea605474085f0040ddc770/?X-Plex-Token=yaKz8CGaR4MYGtZKWz6q
+#EXTINF:-1 tvg-id="plex.tv.OuterSphere.by.Lionsgate.plex" tvg-name="OuterSphere" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200007FE_20240611T050306SQUARE.png&h=250" group-title="TV",OuterSphere
+https://jmp2.uk/stvp-USBD1200007FE

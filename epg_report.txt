@@ -1,9 +1,9 @@
-Guide rebuild report — 2026-12-30 20:49 UTC
+Guide rebuild report — 2026-12-30 20:52 UTC
 
-Channels in playlist.m3u      : 97
-Channels with current guide   : 80
-Programmes written            : 4343
-tvg-id values fixed in playlist: 9
+Channels in playlist.m3u      : 98
+Channels with current guide   : 81
+Programmes written            : 4392
+tvg-id values fixed in playlist: 10
 
 
 SOURCES
@@ -17,7 +17,7 @@ SOURCES
   Plex US: OK (703 channels)
   TCL: OK (382 channels)
 
-IDS REMAPPED THIS RUN (9)
+IDS REMAPPED THIS RUN (10)
   kuJSnTFSgczCPw -> 6a1610bebdf296985fd95603-60e737a4ebef9d002c4d0a0c  [forced]  AfroLandTV
   4pBuvVy3yK9sXf -> FE814954  [forced]  Elevation Church
   2dMNK0Wmk0MNzk -> US1600002OK  [forced]  Lifetime Movies Love & Drama
@@ -27,6 +27,7 @@ IDS REMAPPED THIS RUN (9)
   expKtqqfQs1Jm7 -> TNT.HD.us2  [forced]  TNT East
   AV6zfkWJ1ysSXd -> TNT.HD.(Pacific).us2  [forced]  TNT West
   7TWluMmcZ1H2tr -> 654933ac986ad20008a1f406  [forced]  Little House on the Prairie
+  USBD1200007FE -> plex.tv.OuterSphere.by.Lionsgate.plex  [forced]  OuterSphere
 
 NO CURRENT GUIDE DATA (17)
   - 5ceahFJq3BURXA
