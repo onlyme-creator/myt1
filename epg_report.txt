@@ -1,8 +1,8 @@
-Guide rebuild report — 2026-12-30 23:36 UTC
+Guide rebuild report — 2026-12-31 06:12 UTC
 
 Channels in playlist.m3u      : 98
 Channels with current guide   : 81
-Programmes written            : 4359
+Programmes written            : 4462
 tvg-id values fixed in playlist: 10
 
 
@@ -52,7 +52,7 @@ POSSIBLE MATCHES FOR THE ONES ABOVE (not applied — add to FORCED_MATCHES if ri
   6675c713fc3a46000863dde7  ->  AM961182   (Ebony TV Drama)
   ygQ5blPDvAzvPn  ->  TV.Land.HD.us2   (Afroland AfroKiddos)
   ApGiLjWqppPA0I  ->  TV.Land.HD.us2   (AfroLand Black Experience)
-  a5mk71Du450II4  ->  Comedy.TV.HD.us2   (AfroLand Comedy)
+  a5mk71Du450II4  ->  TV.Land.HD.us2   (AfroLand Comedy)
   5ceahFJq3BURXA  ->  TV.Land.HD.us2   (AfroLand Crime)
   FnTLir8ZypsGat  ->  TV.Land.HD.us2   (Afroland Documentary)
   T57D0KorJhRNvS  ->  TV.Land.HD.us2   (AfroLand Drama)
