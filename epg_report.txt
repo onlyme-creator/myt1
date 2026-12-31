@@ -1,8 +1,8 @@
-Guide rebuild report — 2026-12-31 06:12 UTC
+Guide rebuild report — 2026-12-31 14:28 UTC
 
 Channels in playlist.m3u      : 98
 Channels with current guide   : 81
-Programmes written            : 4462
+Programmes written            : 4497
 tvg-id values fixed in playlist: 10
 
 
@@ -11,11 +11,11 @@ SOURCES
   epgshare01 US_LOCALS1: OK (4471 channels)
   epgshare01 PLEX1: OK (703 channels)
   Pluto US: OK (466 channels)
-  Pluto all regions: OK (2717 channels)
-  Samsung TV Plus US: OK (815 channels)
+  Pluto all regions: OK (2688 channels)
+  Samsung TV Plus US: OK (810 channels)
   Mirror (upstream): OK (190 channels)
   Plex US: OK (703 channels)
-  TCL: OK (382 channels)
+  TCL: OK (366 channels)
 
 IDS REMAPPED THIS RUN (10)
   kuJSnTFSgczCPw -> 6a1610bebdf296985fd95603-60e737a4ebef9d002c4d0a0c  [forced]  AfroLandTV

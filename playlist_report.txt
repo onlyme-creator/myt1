@@ -1,4 +1,4 @@
-Playlist build report — 2026-12-31 06:12 UTC
+Playlist build report — 2026-12-31 14:27 UTC
 
 Curated channels          : 42
 my_channels resolved      : 56 of 56
@@ -6,7 +6,7 @@ Total in playlist.m3u     : 98
 
 SOURCES
   famelack US: OK (1275 channels)
-  Samsung TV Plus US: OK (815 channels)
+  Samsung TV Plus US: OK (810 channels)
   Pluto TV US: OK (466 channels)
   Plex US: OK (703 channels)
 
