@@ -1,8 +1,8 @@
-Guide rebuild report — 2027-01-02 06:02 UTC
+Guide rebuild report — 2027-01-02 13:37 UTC
 
-Channels in playlist.m3u      : 98
+Channels in playlist.m3u      : 97
 Channels with current guide   : 79
-Programmes written            : 4420
+Programmes written            : 4452
 tvg-id values fixed in playlist: 10
 
 
@@ -29,10 +29,9 @@ IDS REMAPPED THIS RUN (10)
   7TWluMmcZ1H2tr -> 654933ac986ad20008a1f406  [forced]  Little House on the Prairie
   USBD1200007FE -> plex.tv.OuterSphere.by.Lionsgate.plex  [forced]  OuterSphere
 
-NO CURRENT GUIDE DATA (19)
+NO CURRENT GUIDE DATA (18)
   - 5ceahFJq3BURXA
   - 6675c713fc3a46000863dde7
-  - 6675c88da1d7ad00084762cb
   - 6913e381b6bf26bb6e798c13
   - 8GpJkh6fPfAEfS
   - 8leebag5ijrpWA
@@ -66,4 +65,3 @@ POSSIBLE MATCHES FOR THE ONES ABOVE (not applied — add to FORCED_MATCHES if ri
   je6NwcL6jo1nTc  ->  TV.Land.HD.us2   (AfroLand Thriller)
   8GpJkh6fPfAEfS  ->  TV.Land.HD.us2   (Afroland Top 10)
   iGKh0L30iSH9Nj  ->  Lifetime.HD.us2   (Lifetime Movie Favorites)
-  6675c88da1d7ad00084762cb  ->  Start.TV.Network.us2   (Star Trek: The Motion Pictures)

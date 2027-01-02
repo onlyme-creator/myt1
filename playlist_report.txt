@@ -1,17 +1,17 @@
-Playlist build report — 2027-01-02 06:02 UTC
+Playlist build report — 2027-01-02 13:37 UTC
 
 Curated channels          : 42
-my_channels resolved      : 56 of 56
-Total in playlist.m3u     : 98
+my_channels resolved      : 55 of 56
+Total in playlist.m3u     : 97
 
 SOURCES
   famelack US: OK (1275 channels)
   Samsung TV Plus US: OK (810 channels)
-  Pluto TV US: OK (463 channels)
+  Pluto TV US: OK (457 channels)
   Plex US: OK (703 channels)
 
-IN my_channels BUT NOT FOUND (0)
-  none
+IN my_channels BUT NOT FOUND (1)
+  - Star Trek: The Motion Pictures
 
 DUPLICATE NAMES SKIPPED (0)
   none
